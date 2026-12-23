@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>The Book of Onitemi</title>
+    <meta
+      name="claude:search"
+      content="A cute birthday storybook website that opens like a real book. It has a cover, page-turn animation and one page per quality, with kind words about a person named Onitemi. Warm cream and rose look. Also known as a digital birthday card or flipbook."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hearts" id="hearts"></div>
+
+    <div class="stage">
+      <div class="book closed" id="book">
+        <!-- Pages are stacked; first in code = bottom. We build them in JS order below. -->
+        <div class="page cover" data-i="0">
+          <div class="face front">
+            <div class="star">✦</div>
+            <div class="small">Happy Birthday</div>
+            <h1>Onitemi</h1>
+            <div class="small">this book is all about you</div>
+            <div class="hint" style="color: #f3d8a8">tap to open me</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 30px">Hi Onitemi,</p>
+            <p style="font-size: 24px; color: var(--rose)">
+              I made this just for you. Take your time and turn the pages.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="1">
+          <div class="face front">
+            <h2>Why I made this</h2>
+            <p>You do so much for the people around you.</p>
+            <p>So I wanted you to have something that is only about you.</p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">
+              So here is what I see when I look at you.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="2">
+          <div class="face front">
+            <div class="big">🌷</div>
+            <h2>You are kind</h2>
+            <p>
+              Your kindness is never for show. It is just how you are with
+              people.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">
+              And it is the kind that makes people feel safe around you.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="3">
+          <div class="face front">
+            <div class="big">🤍</div>
+            <h2>You are caring</h2>
+            <p>You take care of me, in the little ways and the big ways.</p>
+            <p style="font-size: 23px">With you, I always feel looked after.</p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">
+              Thank you for always showing up for me.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="3b">
+          <div class="face front">
+            <div class="big">🕊️</div>
+            <h2>You are patient with me</h2>
+            <p>You never rush me, and you let me be a work in progress.</p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">
+              Your patience means more than you know.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="3c">
+          <div class="face front">
+            <div class="big">⏳</div>
+            <h2>You make time for us</h2>
+            <p>Your days are so full, and you still find room for us.</p>
+            <p style="font-size: 23px">
+              I see the effort, and I am so grateful for it.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">
+              Being chosen on a busy day is a special thing.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="4">
+          <div class="face front">
+            <div class="big">👂</div>
+            <h2>You listen to my rants</h2>
+            <p>All of them. Even the long ones. Even the ones I tell twice.</p>
+            <p style="font-size: 23px">
+              And you never make me feel like too much.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">
+              That is rare, and I do not take it for granted.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="4b">
+          <div class="face front">
+            <div class="big">🙏</div>
+            <h2>You love God</h2>
+            <p>The way you love God is one of my favourite things about you.</p>
+            <p style="font-size: 23px">
+              It shapes the man you are, and I love that man.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">I pray God keeps you, always.</p>
+          </div>
+        </div>
+
+        <div class="page" data-i="5">
+          <div class="face front">
+            <h2>A moment you shone</h2>
+            <img src="onitemi.jpeg" alt="Onitemi" class="pic" />
+            <p style="font-size: 23px">
+              Look at how well you managed your businesses this year. It was not
+              easy, and you did it.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">
+              And I hope you never forget how proud I am of you.
+            </p>
+          </div>
+        </div>
+
+        <div class="page" data-i="5">
+          <div class="face front">
+            <p style="font-size: 23px">
+              Despite all the challenges, I saw how you made so much progress
+              with Tocasson and Oasis.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">I'm in awe of your strength</p>
+          </div>
+        </div>
+
+        <div class="page" data-i="6">
+          <div class="face front">
+            <div class="big">🎂</div>
+            <h2>A wish for your new year</h2>
+            <p>May you be looked after the way you look after everyone else.</p>
+            <p style="font-size: 23px">
+              May this year be gentle and good to you.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">One more thing.</p>
+          </div>
+        </div>
+
+        <div class="page" data-i="6b">
+          <div class="face front">
+            <div class="big">🎁</div>
+            <h2>I owe you</h2>
+            <p>Your birthday gift and our anniversary gift.</p>
+            <p style="font-size: 23px">
+              They are coming, and this book is only the beginning.
+            </p>
+            <div class="hint">tap to turn</div>
+          </div>
+          <div class="face back">
+            <p style="font-size: 24px">One last page.</p>
+          </div>
+        </div>
+
+        <div class="page last" data-i="7" id="lastPage">
+          <div class="face front">
+            <div class="big">💌</div>
+            <h2>Happy Birthday, Onitemi</h2>
+            <p class="msg">
+              You are loved, you are seen, and you are so appreciated.
+            </p>
+            <p class="msg" style="font-size: 22px">
+              Thank you for being you, today and always.
+            </p>
+          </div>
+          <div class="face back"><p>The end 🤍</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="prev" disabled>Back</button>
+      <button id="next">Open</button>
+    </div>
+
+    <script src="scipt.js"></script>
+  </body>
+</html>
